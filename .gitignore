@@ -1,0 +1,10 @@
+target/
+node_modules/
+.anchor/
+test-ledger/
+wallets/
+*.keypair.json
+*-keypair.json
+.DS_Store
+.surfpool/
+*.log

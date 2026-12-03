@@ -1,0 +1,23 @@
+[toolchain]
+anchor_version = "1.2.2"
+solana_version = "4.1.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+task_escrow = "AbDZWsnPhG3Ab7j8GHL6wYA4bKP9auyogwDG8x8CmwyX"
+
+[programs.devnet]
+task_escrow = "AbDZWsnPhG3Ab7j8GHL6wYA4bKP9auyogwDG8x8CmwyX"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "npx ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
